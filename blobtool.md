@@ -12,7 +12,7 @@ You can generate a binary packed blob as follows:
 
 `./blobtool specfile setterfile binaryoutput`
 
-binaryoutput: ff ff
+binaryoutput: `ff ff`
 
 ## Decompile mode
 
